@@ -73,3 +73,4 @@ For the assignment screenshots, capture the server and at least two clients afte
 - `build.ps1` — compile source with `javac`
 - `run-server.ps1` and `run-client.ps1` — build and launch scripts
 - `scripts\smoke-test.ps1` — verify five simultaneous clients, message broadcast, and disconnect notification
+- `.github\workflows\ci.yml` — compile and run the smoke test on pushes and pull requests
